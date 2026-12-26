@@ -45,6 +45,7 @@ This is a Coffee Machine Simulation built using Java and Object-Oriented Program
 
 ## 👨‍💻 Note
 2nd Semester Java OOP academic Project – Coffee Machine Simulation
+>See the database-backed v2 rebuild here: **[coffee-shop-management-system](https://github.com/bismillahalmani/coffee-shop-management-system)** (Java Swing + JDBC + MySQL 8.0+).
 
 ---
 
